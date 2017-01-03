@@ -27,3 +27,4 @@ http://dl.stickershop.line.naver.jp/products/0/0/1/1292850/PC/animation/11859311
 http://dl.stickershop.line.naver.jp/products/0/0/1/6791/PC/stickers/12095840.png
 ![](http://dl.stickershop.line.naver.jp/products/0/0/1/6791/PC/stickers/12095840.png)
 
+http://dl.stickershop.line.naver.jp/products/0/0/1/1321257/PC/stickers.zip
