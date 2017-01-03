@@ -14,6 +14,9 @@ http://dl.stickershop.line.naver.jp/products/0/0/1/{packageId}/PC/animation/{sti
 
 화면 꽉차는 움직이는 스티커일 경우 정지이미지 형식으로 대표이미지만 얻어올 수 있음
 
+이런 형식으로는 전체 스티커모두를 다운받는것도 가능
+http://dl.stickershop.line.naver.jp/products/0/0/1/{packageId}/PC/stickers.zip
+
 ### example
 http://dl.stickershop.line.naver.jp/products/0/0/1/1318837/PC/stickers/12865447.png
 ![](http://dl.stickershop.line.naver.jp/products/0/0/1/1318837/PC/stickers/12865447.png)
