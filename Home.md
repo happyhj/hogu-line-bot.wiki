@@ -12,9 +12,15 @@ http://dl.stickershop.line.naver.jp/products/0/0/1/{packageId}/PC/stickers/{stic
 아래로 하면 움직이는 이미지(애니메이션 스티커일 경우에만 존재, 사파리에서 열면 움직이는것을 확인가능)
 http://dl.stickershop.line.naver.jp/products/0/0/1/{packageId}/PC/animation/{stickerId}.png
 
+화면 꽉차는 움직이는 스티커일 경우 정지이미지 형식으로 대표이미지만 얻어올 수 있음
+
 ### example
 http://dl.stickershop.line.naver.jp/products/0/0/1/1318837/PC/stickers/12865447.png
 ![](http://dl.stickershop.line.naver.jp/products/0/0/1/1318837/PC/stickers/12865447.png)
 
 http://dl.stickershop.line.naver.jp/products/0/0/1/1292850/PC/animation/11859311.png
 ![](http://dl.stickershop.line.naver.jp/products/0/0/1/1292850/PC/animation/11859311.png)
+
+http://dl.stickershop.line.naver.jp/products/0/0/1/6791/PC/animation/12095840.png
+![](http://dl.stickershop.line.naver.jp/products/0/0/1/6791/PC/animation/12095840.png)
+
