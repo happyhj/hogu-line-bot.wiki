@@ -8,5 +8,6 @@
 5. 호구돼지가 잘 알아듣는다.
 
 끝~
-
+```
 javascript:(function(){jQuery(".mdCMN09Li").off("click");jQuery(".mdCMN09Li .mdCMN09Image").each(function(d,c){var b=c.style.backgroundImage.split("/android/stickers/"),a=b[0],a=a.split("/"),a=a[a.length-1],b=b[1].split(".")[0];$(c).append($("<p style='font-size:14px;position:absolute;z-index:10000;color:black;padding: 5px;background-color:rgba(255,255,255,.8);border-radius:5px;'>@stickerImg "+a+" "+b+"</p>"))});})();
+```
